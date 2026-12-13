@@ -43,6 +43,12 @@
   /* 实景明信片相框（微暖白 / 月夜深蓝）与纸张阴影 */
   --color-postcard: #fcf9f2;
   --color-postcard-ink: #5b5145;
+  /* 顶栏社交图标「印泥色」：卡其 / 暖褐墨，像盖印在纸面上 */
+  --color-seal: #8f8170;
+  --color-seal-strong: #4f4337;
+  /* 小红书方块底色（内为白字，需比印泥色更深一档） */
+  --color-seal-badge: #8a7b69;
+  --color-seal-badge-strong: #5c4f41;
   --postcard-shadow: 0 1px 0 rgb(255 255 255 / 0.9) inset, 0 12px 28px -14px rgb(60 45 25 / 0.35), 0 2px 6px -2px rgb(60 45 25 / 0.12);
 
   /*
@@ -85,6 +91,10 @@
   --postmark-elma: #1f6b78;
   --color-postcard: #1a2538;
   --color-postcard-ink: #b9c6d8;
+  --color-seal: #a3978a;
+  --color-seal-strong: #e6dccd;
+  --color-seal-badge: #7d705f;
+  --color-seal-badge-strong: #9a8b77;
   --postcard-shadow: 0 1px 0 rgb(255 255 255 / 0.05) inset, 0 16px 34px -14px rgb(0 0 0 / 0.7), 0 2px 6px -2px rgb(0 0 0 / 0.4);
 }
 
@@ -1059,12 +1069,6 @@
   top: 62%;
   height: 1px;
   background: rgb(255 255 255 / 0.85);
-}
-/* Part 3：展台压深一档暖灰，把纯白的《創作》托出来 */
-.exhibit-showcase[data-stage='plagiarism'] {
-  background:
-    radial-gradient(70% 60% at 50% 18%, color-mix(in srgb, var(--arc) 7%, transparent), transparent 70%),
-    linear-gradient(180deg, #efebe5 0%, #e3ded6 62%, #d3ccc1 62%, #d9d3c9 100%);
 }
 /* 美术馆棉纸白：极淡的暖灰纸纤维噪点 */
 .paper-grain {

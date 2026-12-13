@@ -9,6 +9,7 @@ import { ExhibitShowcase } from "../components/home/ExhibitShowcase";
 import { UniverseConstellation } from "../components/home/UniverseConstellation";
 import { useArcAccent } from "../components/layout/ArcSwitcher";
 import { Footer } from "../components/layout/Footer";
+import { SocialLinks } from "../components/layout/SocialLinks";
 import { LogoMark, ThemeToggle } from "../components/layout/TopNav";
 import { REPO_URL } from "../components/photo/photo";
 import { PlayerCapsule } from "../components/player/PlayerCapsule";
@@ -49,8 +50,8 @@ export function HomeView() {
 function HomeHeader() {
   return (
     <header className="relative z-30 pt-[env(safe-area-inset-top)]">
-      <div className="mx-auto flex max-w-[1240px] items-center gap-3 px-5 py-3 sm:px-8 lg:px-12 lg:py-4">
-        <LogoMark />
+      <div className="mx-auto flex max-w-[1240px] items-center gap-3 px-5 py-3 max-md:gap-2 max-md:px-4 sm:px-8 lg:px-12 lg:py-4">
+        <LogoMark className="h-7 w-[42px] shrink-0 max-md:h-6 max-md:w-9" />
         <div className="leading-tight">
           <p className="whitespace-nowrap font-display text-[17px] font-semibold tracking-wide text-foam sm:text-xl">
             YORUSHIKA ARCHIVE
@@ -59,6 +60,7 @@ function HomeHeader() {
             ヨルシカ文学・音楽アーカイブ
           </p>
         </div>
+        <SocialLinks />
         <div className="ml-auto flex items-center gap-2">
           <SearchButton wide />
           <ThemeToggle />
